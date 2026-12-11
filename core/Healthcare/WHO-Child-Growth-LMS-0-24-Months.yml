@@ -1,0 +1,29 @@
+---
+title: WHO child growth standards LMS tables, 0-24 months
+homepage: https://github.com/ken80207/kennily-open-data
+category: Healthcare
+description: WHO Child Growth Standards LMS (Box-Cox power, median, coefficient of variation) parameters for ages 0-24 months in machine-readable JSON, usable to compute z-scores and percentiles, plus a small infant sleep duration reference table. Derived from the published WHO tables; the WHO data keeps its CC BY-NC-SA 3.0 IGO terms (non-commercial), the accompanying code is MIT. JSON, directly downloadable, no login.
+version: 1.0
+keywords: WHO growth standards, LMS, percentile, z-score, infant growth, pediatrics, infant sleep
+image:
+temporal: 0-24 months of age
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY-NC-SA 3.0 IGO (data); MIT (code)
+publisher:
+  - name: ken80207
+    web: https://github.com/ken80207/kennily-open-data
+organization:
+  - name: World Health Organization (source tables)
+    web: https://www.who.int/tools/child-growth-standards
+issued_time: 2026-11
+sources:
+  - name: kennily-open-data who-child-growth JSON files (LMS, months 0-24)
+    access_url: https://github.com/ken80207/kennily-open-data/tree/main/who-child-growth
+references: []
